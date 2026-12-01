@@ -1,0 +1,3 @@
+game/dev/*
+game/saves/*
+game/*.rpyc

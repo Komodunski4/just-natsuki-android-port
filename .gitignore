@@ -1,0 +1,25 @@
+# Build outputs & large binaries
+*.apk
+*.aab
+*.zip
+*.rpa
+*.rpyc
+*.rpymc
+*.jks
+*.keystore
+
+# Gradle & Android build artifacts
+android-project/.gradle/
+android-project/build/
+android-project/*/build/
+android-project/local.properties
+
+# Local runners & runtime caches
+pc_runner/
+staged_jn/game/saves/
+staged_jn/game/cache/
+staged_jn/log/
+staged_jn/saves/
+__pycache__/
+*.pyc
+.DS_Store

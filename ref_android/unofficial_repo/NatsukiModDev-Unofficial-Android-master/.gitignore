@@ -1,0 +1,9 @@
+game/dev/*
+game/saves/*
+*.rpyc
+*.rpa
+game/cache/
+log/
+log.txt
+traceback.txt
+errors.txt

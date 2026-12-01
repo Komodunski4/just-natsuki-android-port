@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cancel">Отмена</string>
+    <string name="yes">Да</string>
+    <string name="toolbox_title">Инструменты</string>
+    <string name="toolbox_swipe_tip">Смахните от левого края для меню инструментов</string>
+    <string name="tool_virtual_keyboard">Клавиатура</string>
+    <string name="tool_window_controller">Режим окна</string>
+    <string name="renpy_window_mode_title">Режим окна</string>
+    <string name="renpy_window_mode_fullscreen">Полный экран</string>
+    <string name="renpy_window_mode_windowed">Оконный режим</string>
+
+    <string name="piano_settings">Настройки</string>
+    <string name="piano_close">Закрыть</string>
+    <string name="piano_size">Размер пианино</string>
+    <string name="piano_opacity">Прозрачность</string>
+    <string name="piano_hide">Скрыть</string>
+    <string name="piano_show">Показать</string>
+
+    <string name="mas_accessibility_service_label">Just Natsuki</string>
+    <string name="mas_accessibility_service_description">Just Natsuki [RU]</string>
+
+    <string name="mas_boot_title">Just Natsuki v1.3.5</string>
+    <string name="mas_boot_preparing">Подготовка окружения…</string>
+    <string name="mas_boot_launching">Входим в комнату Нацуки…</string>
+    <string name="mas_boot_extracting_ddlc">Распаковка базовых архивов…</string>
+    <string name="mas_boot_extracting_mas">Установка Just Natsuki v1.3.5 [RU]…</string>
+    <string name="mas_boot_finalizing">Настройка сертификатов и каталогов…</string>
+    <string name="mas_boot_need_ddlc_prompt">Выберите официальный архив ddlc-win.zip для продолжения.</string>
+    <string name="mas_boot_verifying_ddlc">Проверка архива…</string>
+    <string name="mas_boot_select_ddlc">Выбрать ddlc-win.zip</string>
+    <string name="mas_boot_retry">Повторить</string>
+    <string name="mas_boot_error">Ошибка подготовки: %1$s</string>
+
+    <string name="game_notification_channel_name">Just Natsuki</string>
+    <string name="game_notification_channel_desc">Уведомления от Нацуки</string>
+    <string name="game_notification_default_title">Нацуки</string>
+    <string name="game_notification_default_message">Нацуки ждёт тебя…</string>
+
+    <string name="title_tools">Инструменты</string>
+    <string name="label_internal_files">Внутренние файлы</string>
+    <string name="label_external_files">Файлы сохранений</string>
+    <string name="title_file_explorer">Проводник</string>
+    <string name="label_import">Импорт</string>
+    <string name="label_export">Экспорт</string>
+    <string name="title_backups">Резервные копии</string>
+    <string name="create_backup">Создать бэкап</string>
+    <string name="restore_backup">Восстановить</string>
+    <string name="delete_backup">Удалить</string>
+    <string name="backup_created_toast">Резервная копия создана!</string>
+    <string name="backup_failed_toast">Ошибка бэкапа: %s</string>
+    <string name="backup_restored_toast">Резервная копия восстановлена!</string>
+    <string name="backup_restore_failed_toast">Ошибка восстановления: %s</string>
+    <string name="backup_deleted_toast">Резервная копия удалена.</string>
+    <string name="backup_delete_failed_toast">Не удалось удалить бэкап.</string>
+    <string name="confirm_restore_title">Восстановить бэкап</string>
+    <string name="confirm_restore_message">Вы уверены, что хотите восстановить эту копию? Текущие данные будут заменены содержимым архива.</string>
+    <string name="confirm_delete_backup_title">Удалить бэкап</string>
+    <string name="confirm_delete_backup_message">Вы уверены, что хотите удалить эту резервную копию?</string>
+    <string name="no_backups_found">Резервных копий нет.</string>
+
+    <string name="action_copy">Копировать</string>
+    <string name="action_cut">Вырезать</string>
+    <string name="action_paste">Вставить</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_rename">Переименовать</string>
+    <string name="delete">Удалить</string>
+    <string name="create">Создать</string>
+    <string name="no">Нет</string>
+    <string name="action_ok">ОК</string>
+
+    <string name="tool_backups_logs">Бэкапы и логи</string>
+    <string name="tool_mini_pip">Мини-окно (PiP)</string>
+    <string name="mas_tool_pip_unavailable">Режим «Картинка в картинке» требует Android 8.0 или выше.</string>
+</resources>

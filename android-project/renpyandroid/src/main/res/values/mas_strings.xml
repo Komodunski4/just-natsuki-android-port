@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mas_accessibility_service_label">Monika After Story — Window Reactions</string>
+    <string name="mas_accessibility_service_description">Allows Monika to recognize which app or webpage title you are viewing while she is minimized or in Picture-in-Picture mode. Typing and passwords are never recorded.</string>
+
+    <string name="mas_boot_title">Just Natsuki v1.3.5</string>
+    <string name="mas_boot_preparing">Preparing workspace…</string>
+    <string name="mas_boot_launching">Entering Natsuki\'s room…</string>
+    <string name="mas_boot_extracting_ddlc">Extracting base archives…</string>
+    <string name="mas_boot_extracting_mas">Installing Just Natsuki v1.3.5 [RU]…</string>
+    <string name="mas_boot_finalizing">Configuring certificates and folders…</string>
+    <string name="mas_boot_need_ddlc_prompt">Please select your official ddlc-win.zip archive to continue.</string>
+    <string name="mas_boot_verifying_ddlc">Verifying archive…</string>
+    <string name="mas_boot_select_ddlc">Select ddlc-win.zip</string>
+    <string name="mas_boot_retry">Retry</string>
+    <string name="mas_boot_error">Setup failed: %1$s</string>
+
+    <string name="piano_hide">Hide</string>
+    <string name="piano_show">Show Piano</string>
+
+    <string name="tool_gifts_notes">Gifts &amp; Notes</string>
+    <string name="tool_docking_station">Docking Station</string>
+    <string name="tool_custom_music">Custom BGM</string>
+    <string name="tool_submods_sprites">Submods &amp; Sprites</string>
+    <string name="tool_backups_logs">Backups &amp; Logs</string>
+    <string name="tool_mini_pip">Mini-Window (PiP)</string>
+    <string name="tool_all_settings">Tools &amp; Permissions</string>
+
+    <string name="mas_toolbox_dashboard_title">MAS Android Toolbox</string>
+    <string name="mas_tool_back_to_game">Back to Monika</string>
+
+    <string name="mas_section_gifts_title">Gifts &amp; Notes (characters/)</string>
+    <string name="mas_section_gifts_desc">Send any .gift item, leave notes like imsorry.txt, or import gift files from storage.</string>
+    <string name="mas_tool_send_gift">Send .gift</string>
+    <string name="mas_tool_write_note">Write Note</string>
+    <string name="mas_tool_import_gift_file">Import File</string>
+    <string name="mas_tool_create_custom">Create</string>
+    <string name="mas_tool_created_file">Created in characters/: %1$s</string>
+    <string name="mas_tool_imported_gifts">Imported %1$d file(s) to characters/</string>
+    <string name="mas_default_apology_note">I\'m really sorry, Monika. Please forgive me.</string>
+
+    <string name="mas_section_docking_title">Docking Station (characters/monika)</string>
+    <string name="mas_section_docking_desc">Take Monika out as a file when going somewhere, and return her file when coming back.</string>
+    <string name="mas_tool_monika_status_present">Status: Monika is in her room (characters/monika exists).</string>
+    <string name="mas_tool_monika_status_docked_recoverable">Status: Monika is docked away (safe local backup kept).</string>
+    <string name="mas_tool_monika_status_absent">Status: characters/monika is currently away.</string>
+    <string name="mas_tool_docking_export">Export / Share</string>
+    <string name="mas_tool_docking_restore_file">Bring Back File</string>
+    <string name="mas_tool_docking_restore_holding">Quick Restore</string>
+    <string name="mas_tool_docking_share_title">Save or share Monika\'s character file</string>
+    <string name="mas_tool_monika_missing_toast">characters/monika is not present right now.</string>
+    <string name="mas_tool_monika_restored">characters/monika restored!</string>
+    <string name="mas_tool_monika_no_backup">No local docked backup found.</string>
+
+    <string name="mas_section_addons_title">Music, Submods, Sprites &amp; Data</string>
+    <string name="mas_section_addons_desc">Add custom background music, install .zip/.rar submods or spritepacks, manage backups, and inspect logs.</string>
+    <string name="mas_tool_bgm_count">Custom music tracks in custom_bgm/: %1$d</string>
+    <string name="mas_tool_add_custom_bgm">Add Custom BGM</string>
+    <string name="mas_tool_imported_bgm">Copied %1$d track(s) into custom_bgm/</string>
+    <string name="mas_tool_install_submods">Submods</string>
+    <string name="mas_tool_install_spritepacks">Spritepacks</string>
+    <string name="mas_tool_backups">Backups</string>
+    <string name="mas_tool_file_explorer">File Manager</string>
+    <string name="mas_tool_view_affection_log">affection.log</string>
+    <string name="mas_tool_log_not_found">affection.log does not exist yet (play a bit first).</string>
+
+    <string name="mas_section_system_title">Permissions, Window Reactions &amp; Language</string>
+    <string name="mas_section_system_desc">Grant optional Android permissions so Monika reacts to apps/browser titles and sends farewell reminders.</string>
+    <string name="mas_tool_perm_summary">Notifications: %1$s | App Watcher: %2$s | Browser Title Service: %3$s</string>
+    <string name="mas_tool_disabled">Off</string>
+    <string name="mas_tool_perm_usage_stats">App Usage Access</string>
+    <string name="mas_tool_perm_accessibility">Accessibility Service</string>
+    <string name="mas_tool_perm_notifications">Notifications</string>
+    <string name="mas_tool_switch_language">EN / RU</string>
+    <string name="mas_tool_enter_pip">Mini-Window (PiP)</string>
+    <string name="mas_tool_pip_unavailable">Picture-in-Picture requires Android 8.0 or newer.</string>
+</resources>
